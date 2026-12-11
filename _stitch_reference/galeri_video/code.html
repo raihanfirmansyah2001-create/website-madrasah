@@ -1,0 +1,223 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri Video — Madrasah Al-Hikmah</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B83',
+        'on-primary-navy': '#FFFFFF',
+        'royal-blue': '#2563EB',
+        'on-royal-blue': '#FFFFFF',
+        'light-blue': '#EAF4FF',
+        'on-light-blue': '#172554',
+        'teal': '#14B8A6',
+        'on-teal': '#00201C',
+        'teal-deep': '#006B5F',
+        'on-teal-deep': '#FFFFFF',
+        'gold-accent': '#F59E0B',
+        'on-gold-accent': '#2A1700',
+        'gold-soft': '#FFEEDE',
+        'on-gold-soft': '#653E00',
+        'dark-text': '#172554',
+        'secondary-text': '#64748B',
+        'primary-10': '#001945',
+        'primary-20': '#002C6F',
+        'primary-80': '#B0C6FF',
+        'primary-90': '#D9E2FF',
+        'primary-95': '#EEF0FF',
+        'tertiary-95': '#B4FFF1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123B83',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001945',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#172554',
+        'light-surface-container-low': '#F8FBFF',
+        'light-surface-container': '#EAF4FF',
+        'light-surface-container-high': '#D9E2FF',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <header class="sticky top-0 z-50 bg-primary-navy/90 backdrop-blur-md border-b border-on-primary-navy/10 shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <a href="../homepage/Homepage.html" class="flex items-center gap-3 shrink-0">
+          <div class="flex h-11 w-11 items-center justify-center rounded-md bg-royal-blue text-on-royal-blue shadow-sm">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3L4 7V12C4 16.97 7.41 21.56 12 22.75C16.59 21.56 20 16.97 20 12V7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path><path d="M8.5 11.5L12 9.5L15.5 11.5V15.5C14.4 14.9 13.2 14.7 12 15.2C10.8 14.7 9.6 14.9 8.5 15.5V11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path></svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-headline text-title-md text-on-primary-navy leading-tight">Madrasah Al-Hikmah</span>
+            <span class="font-label text-label-sm text-primary-80">Berilmu, Berakhlak, Berprestasi</span>
+          </div>
+        </a>
+        <nav aria-label="Navigasi Utama" class="hidden xl:flex items-center gap-5">
+          <a href="../homepage/Homepage.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Beranda</a>
+          <a href="../profil/ProfilMadrasah.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Profil</a>
+          <a href="../program-akademik/ProgramAkademik.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Akademik</a>
+          <a href="../guru/GuruTendik.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Guru &amp; Tenaga Kependidikan</a>
+          <a href="../berita/BeritaArtikel.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Berita</a>
+          <a href="../agenda/AgendaKegiatan.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Agenda</a>
+          <a href="../galeri-foto/GaleriFoto.html" class="font-label text-label-lg text-on-primary-navy border-b-2 border-gold-accent pb-1">Galeri</a>
+          <a href="../kontak/KontakLokasi.html" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy">Kontak</a>
+        </nav>
+        <div class="flex items-center gap-3 shrink-0 min-w-0">
+          <a href="../ppdb/PPDBOnline.html" class="inline-flex h-10 items-center justify-center gap-2 rounded-full bg-gold-accent px-5 text-on-gold-accent font-label text-label-lg shadow-md">
+            <span>PPDB Online</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <section class="bg-gradient-to-br from-light-blue via-light-surface to-primary-95 py-12 lg:py-16 border-b border-light-outline-variant/40">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div>
+            <span class="font-label text-label-sm uppercase tracking-wider text-royal-blue">LIPUTAN VIDEO</span>
+            <h1 class="font-display text-display-lg-mobile lg:text-display-lg text-primary-navy mt-2">Galeri Video Madrasah</h1>
+          </div>
+          <a href="../galeri-foto/GaleriFoto.html" class="inline-flex items-center gap-2 rounded-full bg-primary-navy px-5 py-2.5 font-label text-label-lg text-on-primary-navy hover:bg-royal-blue">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">photo_library</span>
+            <span>Lihat Galeri Foto</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin grid grid-cols-1 md:grid-cols-3 gap-6">
+          <article class="rounded-xl overflow-hidden bg-light-surface border border-light-outline-variant/60 shadow-sm">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7yABw1IJONNWeoUWJbZa0aP4fi1YbP3vKUO-xRDL7G_5F_sEQiOMdsu0CnpmXe-TP2A8RFHQcTzIRKAWnP-p7zjyc6tSN3GQSyNtgRDJpf80habeF6nYjxkbfag2fIpqYsEzVi5A_P1M5quOa7DaDjA9aB3p3dSKU0GyZlGysqHvsbZERqrjudjNpbu47jDnUa0vWDI4y-peQS6TMpiA_8F_LLmdtNMHqs8863AtnjjM_sAyKE2QXWg" alt="Video Profil Madrasah Al-Hikmah" class="w-full h-56 object-cover">
+              <div class="absolute inset-0 bg-primary-10/40 flex items-center justify-center">
+                <span class="flex h-14 w-14 items-center justify-center rounded-full bg-gold-accent text-on-gold-accent shadow-lg">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </div>
+            </div>
+            <div class="p-5">
+              <span class="font-label text-label-sm text-royal-blue tabular-nums">04:32 Menit</span>
+              <h2 class="font-title text-title-md text-primary-navy mt-1">Profil Resmi Madrasah Al-Hikmah 2026</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">Tur virtual fasilitas belajar, program tahfidz, dan testimoni wali murid.</p>
+            </div>
+          </article>
+
+          <article class="rounded-xl overflow-hidden bg-light-surface border border-light-outline-variant/60 shadow-sm">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsGGAmzLpP3nUawOdq87LuiHUw9uXr-bXFU6hsK8Z9CP2buS8ZR5a6PPlIPpDhvMMwUwabnrgKsHPhCxYLI1VTS4A3LpIT5sRr-98oPB8bzzphPD0QgEF-4odl5XPC1qESdHKjR3h1wI9Nkk65wNQuYXmqy_1Jj4AwtYfAMicm_OyTwAPh0CWjCpZiK7zhb0Z0Pq7S_thK9Nm2cphbVIPdQLVf9sLOjpl-teTy2vq5QnVY0Q" alt="Video Peringatan Maulid Nabi" class="w-full h-56 object-cover">
+              <div class="absolute inset-0 bg-primary-10/40 flex items-center justify-center">
+                <span class="flex h-14 w-14 items-center justify-center rounded-full bg-gold-accent text-on-gold-accent shadow-lg">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </div>
+            </div>
+            <div class="p-5">
+              <span class="font-label text-label-sm text-royal-blue tabular-nums">06:15 Menit</span>
+              <h2 class="font-title text-title-md text-primary-navy mt-1">Semarak Maulid Nabi &amp; Pentas Seni Islami</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">Cuplikan penampilan hadroh, pidato tiga bahasa, dan khataman Al-Qur&#39;an.</p>
+            </div>
+          </article>
+
+          <article class="rounded-xl overflow-hidden bg-light-surface border border-light-outline-variant/60 shadow-sm">
+            <div class="relative">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_oxSCvt72hbo0f88FVA9-HCa5Y2rC7lW_8rNuIhWD94SDcpgK468_fhImlmwbe8oV8LvFXudkQqrZIIbbxu9fZYxMVu8o3RO_uebO961c7ZYipJ8nMT6rI30VxLDhDkvuuHY1eqplViEq-kNiCVfNbX1ecaKv7RSEIvytqOVPwHsvn_BA-ONTtX76BWpHY5gVoU3yDN3qStVqqGlvZHWzRHcL5DKB82E_SOJdJdRY4rBPQWHOSHc" alt="Video Ekstrakurikuler Robotik" class="w-full h-56 object-cover">
+              <div class="absolute inset-0 bg-primary-10/40 flex items-center justify-center">
+                <span class="flex h-14 w-14 items-center justify-center rounded-full bg-gold-accent text-on-gold-accent shadow-lg">
+                  <span class="material-symbols-outlined text-headline-md" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+                </span>
+              </div>
+            </div>
+            <div class="p-5">
+              <span class="font-label text-label-sm text-royal-blue tabular-nums">03:48 Menit</span>
+              <h2 class="font-title text-title-md text-primary-navy mt-1">Inovasi Siswa di Klub Robotik Madrasah</h2>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-1">Dokumentasi perancangan robot line-follower oleh siswa kelas unggulan.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-primary-10 text-on-primary-navy py-8">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-md text-primary-80">
+        <p>© 2026 Madrasah Al-Hikmah. Berilmu, Berakhlak, Berprestasi.</p>
+        <a href="../homepage/Homepage.html" class="hover:text-on-primary-navy">Kembali ke Beranda</a>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

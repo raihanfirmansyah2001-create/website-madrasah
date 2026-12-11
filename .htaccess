@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # Block direct access to sensitive internal directories if accessed from root URL
+    RewriteRule ^(\.env|_stitch_reference|storage|bootstrap|config|database|resources|routes|tests|vendor|app) - [F,L,NC]
+
+    # Forward subdirectory requests (e.g. http://localhost/website-madrasah/) to Laravel public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

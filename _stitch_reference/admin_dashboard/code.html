@@ -1,0 +1,259 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard — Admin CMS Madrasah Al-Hikmah</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B83',
+        'on-primary-navy': '#FFFFFF',
+        'royal-blue': '#2563EB',
+        'on-royal-blue': '#FFFFFF',
+        'light-blue': '#EAF4FF',
+        'on-light-blue': '#172554',
+        'teal': '#14B8A6',
+        'on-teal': '#00201C',
+        'teal-deep': '#006B5F',
+        'on-teal-deep': '#FFFFFF',
+        'gold-accent': '#F59E0B',
+        'on-gold-accent': '#2A1700',
+        'gold-soft': '#FFEEDE',
+        'on-gold-soft': '#653E00',
+        'dark-text': '#172554',
+        'secondary-text': '#64748B',
+        'primary-10': '#001945',
+        'primary-20': '#002C6F',
+        'primary-80': '#B0C6FF',
+        'primary-90': '#D9E2FF',
+        'primary-95': '#EEF0FF',
+        'tertiary-95': '#B4FFF1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123B83',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001945',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#172554',
+        'light-surface-container-low': '#F8FBFF',
+        'light-surface-container': '#EAF4FF',
+        'light-surface-container-high': '#D9E2FF',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface-container-low text-light-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Navy Sidebar -->
+    <aside class="hidden lg:flex w-64 shrink-0 min-h-[1024px] flex-col bg-primary-navy text-on-primary-navy p-5 justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-3 pb-4 border-b border-on-primary-navy/15">
+          <div class="flex h-10 w-10 items-center justify-center rounded-md bg-royal-blue text-on-royal-blue">
+            <span class="material-symbols-outlined">school</span>
+          </div>
+          <div>
+            <p class="font-headline text-label-lg text-on-primary-navy">CMS Madrasah</p>
+            <p class="font-label text-label-sm text-primary-80">Panel Admin</p>
+          </div>
+        </div>
+        <nav aria-label="Menu Admin" class="flex flex-col gap-1 font-label text-label-lg">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 rounded-md bg-royal-blue px-3 py-2.5 text-on-royal-blue"><span class="material-symbols-outlined text-title-md">dashboard</span><span>Dashboard</span></a>
+          <a href="../profil/ProfilMadrasah.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">account_balance</span><span>Profil Madrasah</span></a>
+          <a href="../homepage/Homepage.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">web</span><span>Halaman Website</span></a>
+          <a href="../admin-berita/AdminBeritaForm.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">newspaper</span><span>Berita</span></a>
+          <a href="../admin-pengumuman/AdminPengumumanForm.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">campaign</span><span>Pengumuman</span></a>
+          <a href="../agenda/AgendaKegiatan.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">event</span><span>Agenda</span></a>
+          <a href="../admin-guru/AdminGuru.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">groups</span><span>Guru</span></a>
+          <a href="../program-akademik/ProgramAkademik.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">menu_book</span><span>Program Akademik</span></a>
+          <a href="../admin-galeri/AdminGaleri.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">photo_library</span><span>Galeri</span></a>
+          <a href="../admin-ppdb/AdminPPDB.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">assignment_ind</span><span>PPDB</span></a>
+          <a href="../admin-galeri/AdminGaleri.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">perm_media</span><span>Media Library</span></a>
+          <a href="../admin-pengaturan/AdminPengaturan.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">settings</span><span>Pengaturan</span></a>
+          <a href="../admin-pengaturan/AdminPengaturan.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-90 hover:bg-primary-20"><span class="material-symbols-outlined text-title-md">admin_panel_settings</span><span>Manajemen Admin</span></a>
+        </nav>
+      </div>
+      <a href="../admin-login/AdminLogin.html" class="flex items-center gap-3 rounded-md px-3 py-2 text-primary-80 hover:bg-primary-20 font-label text-label-lg">
+        <span class="material-symbols-outlined text-title-md">logout</span><span>Keluar</span>
+      </a>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar -->
+      <header class="h-16 bg-light-surface border-b border-light-outline-variant/60 px-6 flex items-center justify-between gap-4">
+        <h1 class="font-headline text-title-md text-primary-navy">Dashboard Utama</h1>
+        <div class="flex items-center gap-4">
+          <a href="../homepage/Homepage.html" class="font-label text-label-sm text-royal-blue hover:text-primary-navy">Lihat Website</a>
+          <div class="flex items-center gap-2.5">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDRKX2-zBk2gmnrJ0tiSTw7kRHQpEkY54gdV71ayqQg8WVKkxxZwJLWEGQRWvDlUKCTr7jp_2c0MgZ_3nvaBl7cumV9kQfS5SlkpzRxIbh15C01IXqYkNvj385cFKCDDPzuSiMx5GHELXZK6J3kZE7z-jxZzcaDmjar_5usb79pCOao8RJIQtTNZIt6HClfT1tbHyU7RQRvmNgia-RkCCwBSzeIFCmshBtl7qp1eeL9RVPkB3qHcsKNDw" alt="Admin" class="h-9 w-9 rounded-full object-cover">
+            <span class="hidden sm:inline font-label text-label-lg text-primary-navy">Admin Utama</span>
+          </div>
+        </div>
+      </header>
+
+      <main class="p-6 lg:p-8 flex flex-col gap-6">
+        <!-- Welcome Banner -->
+        <div class="rounded-2xl bg-gradient-to-r from-primary-navy to-royal-blue p-6 text-on-primary-navy flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-headline-md text-on-primary-navy">Assalamu&#39;alaikum, Admin Madrasah Al-Hikmah</h2>
+            <p class="font-body text-body-md text-primary-90 mt-1">Ringkasan aktivitas portal website, berita terbaru, dan pendaftar PPDB hari ini.</p>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <a href="../admin-berita/AdminBeritaForm.html" class="inline-flex items-center gap-2 rounded-full bg-gold-accent px-5 py-2.5 font-label text-label-lg text-on-gold-accent shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              <span>Tulis Berita</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- 4 Statistics Cards -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="rounded-xl bg-light-surface p-5 border border-light-outline-variant/60 shadow-sm">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Total Pendaftar PPDB</p>
+            <p class="font-headline text-headline-lg text-primary-navy mt-1 tabular-nums">342</p>
+            <p class="font-body text-body-md text-teal-deep mt-1">+24 pendaftar minggu ini</p>
+          </div>
+          <div class="rounded-xl bg-light-surface p-5 border border-light-outline-variant/60 shadow-sm">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Berita Terbit</p>
+            <p class="font-headline text-headline-lg text-royal-blue mt-1 tabular-nums">48</p>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">3 artikel baru bulan ini</p>
+          </div>
+          <div class="rounded-xl bg-light-surface p-5 border border-light-outline-variant/60 shadow-sm">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Pengumuman Aktif</p>
+            <p class="font-headline text-headline-lg text-primary-navy mt-1 tabular-nums">7</p>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Termasuk jadwal PAS &amp; PPDB</p>
+          </div>
+          <div class="rounded-xl bg-light-surface p-5 border border-light-outline-variant/60 shadow-sm">
+            <p class="font-label text-label-sm text-light-on-surface-variant">Data Guru &amp; Tendik</p>
+            <p class="font-headline text-headline-lg text-teal-deep mt-1 tabular-nums">54</p>
+            <p class="font-body text-body-md text-light-on-surface-variant mt-1">Semua profil terverifikasi</p>
+          </div>
+        </div>
+
+        <!-- Table + Quick Actions -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div class="lg:col-span-8 rounded-xl bg-light-surface border border-light-outline-variant/60 shadow-sm overflow-hidden">
+            <div class="p-5 border-b border-light-outline-variant/50 flex items-center justify-between">
+              <h3 class="font-title text-title-md text-primary-navy">Berita Terbaru</h3>
+              <a href="../admin-berita/AdminBeritaForm.html" class="font-label text-label-sm text-royal-blue">Tambah Berita</a>
+            </div>
+            <div class="overflow-x-auto">
+              <table class="w-full text-left border-collapse">
+                <thead class="bg-light-surface-container-low font-label text-label-sm text-light-on-surface-variant">
+                  <tr>
+                    <th class="px-5 py-3">Judul Artikel</th>
+                    <th class="px-5 py-3">Kategori</th>
+                    <th class="px-5 py-3">Tanggal</th>
+                    <th class="px-5 py-3">Status</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-light-outline-variant/40 font-body text-body-md">
+                  <tr>
+                    <td class="px-5 py-3.5 text-primary-navy font-medium">Peringatan Maulid Nabi &amp; Pentas Seni Islami</td>
+                    <td class="px-5 py-3.5">Kegiatan Islami</td>
+                    <td class="px-5 py-3.5 tabular-nums">06 Des 2026</td>
+                    <td class="px-5 py-3.5"><span class="rounded-full bg-tertiary-95 px-2.5 py-0.5 font-label text-label-sm text-teal-deep">Terbit</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3.5 text-primary-navy font-medium">Tim Olimpiade Raih Medali Emas KSM Provinsi</td>
+                    <td class="px-5 py-3.5">Prestasi Siswa</td>
+                    <td class="px-5 py-3.5 tabular-nums">29 Nov 2026</td>
+                    <td class="px-5 py-3.5"><span class="rounded-full bg-tertiary-95 px-2.5 py-0.5 font-label text-label-sm text-teal-deep">Terbit</span></td>
+                  </tr>
+                  <tr>
+                    <td class="px-5 py-3.5 text-primary-navy font-medium">Praktik Ibadah Amaliyah &amp; Eksperimen Sains</td>
+                    <td class="px-5 py-3.5">Pembelajaran</td>
+                    <td class="px-5 py-3.5 tabular-nums">18 Nov 2026</td>
+                    <td class="px-5 py-3.5"><span class="rounded-full bg-tertiary-95 px-2.5 py-0.5 font-label text-label-sm text-teal-deep">Terbit</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="lg:col-span-4 rounded-xl bg-light-surface border border-light-outline-variant/60 shadow-sm p-5 flex flex-col gap-4">
+            <h3 class="font-title text-title-md text-primary-navy">Aksi Cepat</h3>
+            <div class="flex flex-col gap-2.5">
+              <a href="../admin-pengumuman/AdminPengumumanForm.html" class="flex items-center justify-between rounded-lg bg-light-surface-container-low px-4 py-3 font-label text-label-lg text-primary-navy hover:bg-light-blue"><span>Buat Pengumuman Baru</span><span class="material-symbols-outlined text-royal-blue">arrow_forward</span></a>
+              <a href="../admin-ppdb/AdminPPDB.html" class="flex items-center justify-between rounded-lg bg-light-surface-container-low px-4 py-3 font-label text-label-lg text-primary-navy hover:bg-light-blue"><span>Verifikasi Pendaftar PPDB</span><span class="material-symbols-outlined text-royal-blue">arrow_forward</span></a>
+              <a href="../admin-galeri/AdminGaleri.html" class="flex items-center justify-between rounded-lg bg-light-surface-container-low px-4 py-3 font-label text-label-lg text-primary-navy hover:bg-light-blue"><span>Unggah Foto Galeri</span><span class="material-symbols-outlined text-royal-blue">arrow_forward</span></a>
+              <a href="../admin-pengaturan/AdminPengaturan.html" class="flex items-center justify-between rounded-lg bg-light-surface-container-low px-4 py-3 font-label text-label-lg text-primary-navy hover:bg-light-blue"><span>Pengaturan Website</span><span class="material-symbols-outlined text-royal-blue">arrow_forward</span></a>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </div>
+
+
+</body></html>

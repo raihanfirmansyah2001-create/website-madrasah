@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.material-symbols-outlined,
+.material-symbols-rounded,
+.material-symbols-sharp,
+.material-icons {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+}
+
+[x-cloak] {
+    display: none !important;
+}
+
+.prose-madrasah h2 {
+    @apply font-headline text-headline-md text-primary-navy mt-6 mb-3;
+}
+.prose-madrasah h3 {
+    @apply font-title text-title-md text-primary-navy mt-5 mb-2;
+}
+.prose-madrasah p {
+    @apply font-body text-body-lg text-light-on-surface leading-relaxed mb-4;
+}
+.prose-madrasah ul {
+    @apply list-disc pl-6 mb-4 space-y-1.5 font-body text-body-lg text-light-on-surface;
+}
+.prose-madrasah ol {
+    @apply list-decimal pl-6 mb-4 space-y-1.5 font-body text-body-lg text-light-on-surface;
+}
+.prose-madrasah blockquote {
+    @apply border-l-4 border-royal-blue bg-light-surface-container-low px-4 py-3 rounded-r-md italic text-primary-navy my-4;
+}
+.prose-madrasah a {
+    @apply text-royal-blue underline hover:text-primary-navy;
+}
+
+@media print {
+    header,
+    footer,
+    .no-print {
+        display: none !important;
+    }
+    body {
+        background: #ffffff !important;
+    }
+}

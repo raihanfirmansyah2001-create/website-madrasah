@@ -1,0 +1,876 @@
+<!DOCTYPE html><html lang="id" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda — Madrasah Al-Hikmah | Berilmu, Berakhlak, Berprestasi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary-navy': '#123B83',
+        'on-primary-navy': '#FFFFFF',
+        'royal-blue': '#2563EB',
+        'on-royal-blue': '#FFFFFF',
+        'light-blue': '#EAF4FF',
+        'on-light-blue': '#172554',
+        'teal': '#14B8A6',
+        'on-teal': '#00201C',
+        'teal-deep': '#006B5F',
+        'on-teal-deep': '#FFFFFF',
+        'gold-accent': '#F59E0B',
+        'on-gold-accent': '#2A1700',
+        'gold-soft': '#FFEEDE',
+        'on-gold-soft': '#653E00',
+        'dark-text': '#172554',
+        'secondary-text': '#64748B',
+        'primary-10': '#001945',
+        'primary-20': '#002C6F',
+        'primary-80': '#B0C6FF',
+        'primary-90': '#D9E2FF',
+        'primary-95': '#EEF0FF',
+        'tertiary-95': '#B4FFF1',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'light-primary': '#123B83',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#D9E2FF',
+        'light-on-primary-container': '#001945',
+        'light-secondary': '#2563EB',
+        'light-on-secondary': '#FFFFFF',
+        'light-surface': '#FFFFFF',
+        'light-on-surface': '#172554',
+        'light-surface-container-low': '#F8FBFF',
+        'light-surface-container': '#EAF4FF',
+        'light-surface-container-high': '#D9E2FF',
+        'light-on-surface-variant': '#475569',
+        'light-outline': '#94A3B8',
+        'light-outline-variant': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '14px',
+        'lg': '18px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-royal-blue selection:text-on-royal-blue">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- A. HEADER / NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-primary-navy/90 backdrop-blur-md border-b border-on-primary-navy/10 shadow-sm">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin h-20 flex items-center justify-between gap-gutter-md">
+        <!-- Left: Logo, Name & Tagline -->
+        <a href="#beranda" class="flex items-center gap-3 shrink-0 group">
+          <div class="flex h-11 w-11 items-center justify-center rounded-md bg-royal-blue text-on-royal-blue shadow-sm group-hover:bg-gold-accent group-hover:text-on-gold-accent transition-colors duration-state-change">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M12 3L4 7V12C4 16.97 7.41 21.56 12 22.75C16.59 21.56 20 16.97 20 12V7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+              <path d="M8.5 11.5L12 9.5L15.5 11.5V15.5C14.4 14.9 13.2 14.7 12 15.2C10.8 14.7 9.6 14.9 8.5 15.5V11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-on-primary-navy leading-tight">Madrasah Al-Hikmah</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary-80">Berilmu, Berakhlak, Berprestasi</span>
+          </div>
+        </a>
+
+        <!-- Center: Desktop Navigation -->
+        <nav aria-label="Navigasi Utama" class="hidden xl:flex items-center gap-5">
+          <a href="#beranda" class="font-label text-label-lg text-on-primary-navy hover:text-gold-accent transition-colors duration-state-change">Beranda</a>
+          <a href="#tentang" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change">Profil</a>
+          <div class="relative group">
+            <button type="button" class="inline-flex items-center gap-1 font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change" aria-expanded="false" aria-haspopup="true">
+              <span>Akademik</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">expand_more</span>
+            </button>
+            <div class="invisible opacity-0 group-hover:visible group-hover:opacity-100 absolute left-0 top-full pt-3 w-60 transition-opacity duration-surface-enter">
+              <div class="rounded-lg bg-light-surface p-2 shadow-lg border border-light-outline-variant/50 flex flex-col gap-1">
+                <a href="#program" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-navy hover:bg-light-blue transition-colors">Program Tahfidz Al-Qur&#39;an</a>
+                <a href="#program" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-navy hover:bg-light-blue transition-colors">Pendidikan Agama Islam</a>
+                <a href="#program" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-navy hover:bg-light-blue transition-colors">Sains &amp; Teknologi</a>
+                <a href="#program" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-navy hover:bg-light-blue transition-colors">Bahasa Arab &amp; Inggris</a>
+              </div>
+            </div>
+          </div>
+          <a href="#tentang" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change">Guru &amp; Tenaga Kependidikan</a>
+          <a href="#berita" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change">Berita</a>
+          <a href="#pengumuman" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change">Agenda</a>
+          <a href="#galeri" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change">Galeri</a>
+          <a href="#kontak" class="font-label text-label-lg text-primary-90 hover:text-on-primary-navy transition-colors duration-state-change">Kontak</a>
+        </nav>
+
+        <!-- Right: Search + PPDB CTA + Mobile Menu -->
+        <div class="flex items-center gap-3 shrink-0 min-w-0">
+          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Cari informasi madrasah" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-on-primary-navy/10 text-on-primary-navy hover:bg-on-primary-navy/20 transition-colors duration-state-change">
+            <span class="material-symbols-outlined">search</span>
+          </button>
+
+          <a href="#ppdb" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="hidden sm:inline-flex h-10 items-center justify-center gap-2 rounded-full bg-gold-accent px-5 text-on-gold-accent font-label shadow-md hover:bg-gold-soft transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">PPDB Online</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Buka menu navigasi" class="xl:hidden inline-flex h-10 w-10 items-center justify-center rounded-md bg-on-primary-navy/10 text-on-primary-navy hover:bg-on-primary-navy/20 transition-colors">
+            <span class="material-symbols-outlined">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Expandable Search Bar -->
+      <div id="search-bar" class="hidden border-t border-on-primary-navy/10 bg-primary-20/95 backdrop-blur-md">
+        <div class="max-w-7xl mx-auto px-page-margin py-3 flex items-center gap-3">
+          <span class="material-symbols-outlined text-primary-80" aria-hidden="true">search</span>
+          <input type="search" placeholder="Cari berita, pengumuman, jadwal PPDB, atau program akademik..." class="w-full bg-transparent border-0 text-on-primary-navy placeholder:text-primary-80 focus:ring-0 font-body text-body-md">
+          <button id="search-close-btn" type="button" aria-label="Tutup pencarian" class="text-primary-80 hover:text-on-primary-navy">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <div id="mobile-drawer" class="hidden xl:hidden border-t border-on-primary-navy/10 bg-primary-navy px-page-margin py-4">
+        <nav aria-label="Navigasi Mobile" class="flex flex-col gap-2">
+          <a href="#beranda" class="rounded-sm px-3 py-2 font-label text-label-lg text-on-primary-navy hover:bg-primary-20">Beranda</a>
+          <a href="#tentang" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Profil</a>
+          <a href="#program" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Akademik</a>
+          <a href="#tentang" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Guru &amp; Tenaga Kependidikan</a>
+          <a href="#berita" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Berita</a>
+          <a href="#pengumuman" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Agenda</a>
+          <a href="#galeri" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Galeri</a>
+          <a href="#kontak" class="rounded-sm px-3 py-2 font-label text-label-lg text-primary-90 hover:bg-primary-20">Kontak</a>
+          <a href="#ppdb" class="mt-2 inline-flex items-center justify-center gap-2 rounded-full bg-gold-accent px-5 py-2.5 text-on-gold-accent font-label text-label-lg">
+            <span>PPDB Online</span>
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- B. HERO SECTION -->
+      <section id="beranda" class="relative overflow-hidden bg-gradient-to-br from-light-blue via-light-surface to-primary-95 pt-12 pb-24 lg:pt-20 lg:pb-28">
+        <!-- Decorative Floating Circles & Blurred Lights -->
+        <div class="pointer-events-none absolute -top-24 -left-24 h-80 w-80 rounded-full bg-royal-blue/10 blur-3xl" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute top-1/3 right-0 h-96 w-96 rounded-full bg-teal/10 blur-3xl" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute top-16 left-1/2 h-5 w-5 rounded-full bg-royal-blue/25" aria-hidden="true"></div>
+        <div class="pointer-events-none absolute bottom-24 left-12 h-8 w-8 rounded-full border-2 border-royal-blue/25" aria-hidden="true"></div>
+
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin relative z-10">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-12">
+            <!-- Left Content -->
+            <div class="lg:col-span-6 flex flex-col items-start gap-6">
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" class="inline-flex items-center gap-2 rounded-full bg-light-surface/90 backdrop-blur-sm border border-primary-90 px-4 py-1.5 text-primary-navy shadow-sm">
+                <span class="inline-block h-2 w-2 rounded-full bg-teal" aria-hidden="true"></span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">Selamat Datang di Website Resmi Madrasah</span>
+              </span>
+
+              <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile lg:text-display-lg text-primary-navy text-balance">
+                Membangun Generasi Islami, Cerdas, dan Berprestasi
+              </h1>
+
+              <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Madrasah berkomitmen menghadirkan pendidikan berkualitas yang memadukan ilmu pengetahuan, nilai-nilai keislaman, pembentukan karakter, dan keterampilan untuk masa depan.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-1">
+                <a href="#program" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-royal-blue px-7 py-3.5 text-on-royal-blue font-label shadow-[0_10px_25px_-5px_rgba(37,99,235,0.4)] hover:bg-primary-navy transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Jelajahi Madrasah</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">explore</span>
+                </a>
+
+                <a href="#tentang" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full border border-light-outline-variant bg-light-surface/90 backdrop-blur-sm px-6 py-3.5 text-primary-navy font-label hover:bg-light-blue transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-royal-blue" aria-hidden="true">play_circle</span>
+                  <span data-design-text-token="label-lg">Profil Madrasah</span>
+                </a>
+              </div>
+
+              <!-- Decorative Motto -->
+              <div class="flex items-center gap-3 pt-2">
+                <span class="h-px w-8 bg-gold-accent" aria-hidden="true"></span>
+                <span class="font-title text-title-md italic text-primary-navy/80">Ilmu, Iman, Amal</span>
+              </div>
+            </div>
+
+            <!-- Right Content: Hero Photography -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-2xl bg-light-surface/70 backdrop-blur-md p-3 shadow-[0_24px_60px_-12px_rgba(18,59,131,0.2)] border border-light-surface">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBW03RPH4jFtUhCZd_KFLXR2UGBMx46yYgVuF9FbtkajgeX7R9AC61ymR0uEp-QsE2C6SSu5-CW0hGRFt6CYIxlcuPumjT5wx8XG_gXW9myvx9XKw5smQXUxhn0-RPU_bD3KQ9kP-lxQzrSft_zh7PTtSIhQTYuBZIM6slO7NfKP2yqeJwn3fF-n6VQPhnKBcG_N62naE-Ie4Ervxp24fMEPeYyG_Vc3dJarA_d2zRCD06PVw0LdJri" alt="Siswa dan siswi Madrasah Al-Hikmah mengenakan seragam Islami membawa buku pelajaran di depan gedung madrasah" class="w-full h-80 sm:h-[430px] object-cover rounded-xl">
+
+                <!-- Floating Glass Accreditation Badge -->
+                <div class="hidden sm:flex items-center gap-3 rounded-xl bg-light-surface/95 backdrop-blur-md px-4 py-3 shadow-lg border border-light-outline-variant/40 absolute -bottom-5 left-6">
+                  <div class="flex h-10 w-10 items-center justify-center rounded-full bg-gold-soft text-on-gold-soft">
+                    <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">verified</span>
+                  </div>
+                  <div>
+                    <p class="font-label text-label-lg text-primary-navy">Terakreditasi A (Unggul)</p>
+                    <p class="font-body text-body-md text-light-on-surface-variant">Kurikulum Merdeka &amp; Tahfidz</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- C. FEATURE HIGHLIGHT CARDS -->
+      <section aria-label="Keunggulan Madrasah" class="relative z-20 -mt-12 pb-section-sm lg:pb-section-lg">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+            <!-- Card 1 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface/90 backdrop-blur-md p-6 border border-light-outline-variant/50 shadow-[0_12px_36px_-8px_rgba(18,59,131,0.12)] flex flex-col gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-light-blue text-royal-blue">
+                <span class="material-symbols-outlined">menu_book</span>
+              </div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Pendidikan Berkualitas</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pembelajaran unggul untuk masa depan gemilang.</p>
+            </article>
+
+            <!-- Card 2 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface/90 backdrop-blur-md p-6 border border-light-outline-variant/50 shadow-[0_12px_36px_-8px_rgba(18,59,131,0.12)] flex flex-col gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-tertiary-95 text-teal-deep">
+                <span class="material-symbols-outlined">groups</span>
+              </div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Guru Profesional</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Didampingi pendidik berpengalaman dan inspiratif.</p>
+            </article>
+
+            <!-- Card 3 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface/90 backdrop-blur-md p-6 border border-light-outline-variant/50 shadow-[0_12px_36px_-8px_rgba(18,59,131,0.12)] flex flex-col gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-gold-soft text-on-gold-soft">
+                <span class="material-symbols-outlined">emoji_events</span>
+              </div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Prestasi Madrasah</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Mendorong siswa meraih prestasi akademik dan non-akademik.</p>
+            </article>
+
+            <!-- Card 4 -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface/90 backdrop-blur-md p-6 border border-light-outline-variant/50 shadow-[0_12px_36px_-8px_rgba(18,59,131,0.12)] flex flex-col gap-3">
+              <div class="flex h-12 w-12 items-center justify-center rounded-full bg-primary-90 text-primary-navy">
+                <span class="material-symbols-outlined">account_balance</span>
+              </div>
+              <h2 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Fasilitas Modern</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Lingkungan belajar nyaman, aman, dan Islami.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- D. ABOUT MADRASAH SECTION -->
+      <section id="tentang" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="grid grid-cols-1 lg:grid-cols-12 items-center gap-10 lg:gap-14">
+            <!-- Left: Building Photo + Location Overlay -->
+            <div class="lg:col-span-6 relative">
+              <div class="relative rounded-2xl overflow-hidden shadow-[0_20px_50px_-12px_rgba(18,59,131,0.16)]">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7yABw1IJONNWeoUWJbZa0aP4fi1YbP3vKUO-xRDL7G_5F_sEQiOMdsu0CnpmXe-TP2A8RFHQcTzIRKAWnP-p7zjyc6tSN3GQSyNtgRDJpf80habeF6nYjxkbfag2fIpqYsEzVi5A_P1M5quOa7DaDjA9aB3p3dSKU0GyZlGysqHvsbZERqrjudjNpbu47jDnUa0vWDI4y-peQS6TMpiA_8F_LLmdtNMHqs8863AtnjjM_sAyKE2QXWg" alt="Gedung utama Madrasah Al-Hikmah yang modern dan asri" class="w-full h-80 sm:h-[420px] object-cover">
+                <div class="absolute bottom-4 left-4 right-4 sm:right-auto inline-flex items-center gap-2.5 rounded-xl bg-light-surface/95 backdrop-blur-md px-4 py-2.5 shadow-md">
+                  <span class="material-symbols-outlined text-royal-blue" aria-hidden="true">location_on</span>
+                  <span class="font-label text-label-lg text-primary-navy">Jl. Pendidikan Islam No. 45, Yogyakarta</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: About Copy + Stats -->
+            <div class="lg:col-span-6 flex flex-col gap-6">
+              <div class="flex flex-col gap-3">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-royal-blue">TENTANG MADRASAH KAMI</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary-navy text-balance">
+                  Membangun Karakter Melalui Pendidikan Islami
+                </h2>
+                <p class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+                  Madrasah kami berkomitmen memberikan pendidikan berkualitas dengan mengintegrasikan keunggulan akademik, nilai-nilai Islam, pembentukan akhlak mulia, serta pengembangan potensi peserta didik.
+                </p>
+              </div>
+
+              <!-- 4 Compact Statistics -->
+              <div class="grid grid-cols-2 gap-4">
+                <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-4">
+                  <p class="font-headline text-headline-md text-primary-navy tabular-nums">25+</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Tahun Pengalaman</p>
+                </div>
+                <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-4">
+                  <p class="font-headline text-headline-md text-royal-blue tabular-nums">1.200+</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Peserta Didik</p>
+                </div>
+                <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-4">
+                  <p class="font-headline text-headline-md text-teal-deep tabular-nums">50+</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Guru dan Tenaga Kependidikan</p>
+                </div>
+                <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-4">
+                  <p class="font-headline text-headline-md text-primary-navy tabular-nums">100%</p>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Komitmen Pengembangan Karakter</p>
+                </div>
+              </div>
+
+              <div>
+                <a href="#program" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center gap-2 rounded-full bg-primary-navy px-6 py-3 text-on-primary-navy font-label hover:bg-royal-blue transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Selengkapnya</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- E. PROGRAM AKADEMIK -->
+      <section id="program" class="py-section-sm lg:py-section-lg bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="max-w-2xl mb-10 flex flex-col gap-2">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-royal-blue">PROGRAM PENDIDIKAN</span>
+            <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary-navy">Jelajahi Program Akademik Kami</h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 items-stretch">
+            <!-- Program 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/60 shadow-[0_8px_24px_-6px_rgba(18,59,131,0.08)]">
+              <div class="flex flex-col gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-tertiary-95 text-teal-deep">
+                  <span class="material-symbols-outlined">auto_stories</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Program Tahfidz Al-Qur&#39;an</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Pembinaan hafalan Al-Qur&#39;an bertahap dengan metode talaqqi, perbaikan tajwid, dan muroja&#39;ah harian.</p>
+              </div>
+              <footer class="pt-5 mt-5 border-t border-light-outline-variant/40">
+                <a href="#ppdb" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Pelajari Lebih Lanjut</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Program 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/60 shadow-[0_8px_24px_-6px_rgba(18,59,131,0.08)]">
+              <div class="flex flex-col gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-light-blue text-royal-blue">
+                  <span class="material-symbols-outlined">mosque</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Pendidikan Agama Islam</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Penguatan akidah, fiqih ibadah, akhlak karimah, dan sejarah peradaban Islam dalam keseharian siswa.</p>
+              </div>
+              <footer class="pt-5 mt-5 border-t border-light-outline-variant/40">
+                <a href="#ppdb" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Pelajari Lebih Lanjut</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Program 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/60 shadow-[0_8px_24px_-6px_rgba(18,59,131,0.08)]">
+              <div class="flex flex-col gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-90 text-primary-navy">
+                  <span class="material-symbols-outlined">science</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Sains dan Teknologi</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-balance">Pembelajaran STEM berbasis riset laboratorium, pengenalan koding, dan pembinaan olimpiade sains nasional.</p>
+              </div>
+              <footer class="pt-5 mt-5 border-t border-light-outline-variant/40">
+                <a href="#ppdb" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Pelajari Lebih Lanjut</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Program 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/60 shadow-[0_8px_24px_-6px_rgba(18,59,131,0.08)]">
+              <div class="flex flex-col gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-gold-soft text-on-gold-soft">
+                  <span class="material-symbols-outlined">translate</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Bahasa Arab dan Inggris</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Program bilingual aktif melalui percakapan harian, pidato dua bahasa, dan pembiasaan literasi global.</p>
+              </div>
+              <footer class="pt-5 mt-5 border-t border-light-outline-variant/40">
+                <a href="#ppdb" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Pelajari Lebih Lanjut</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Program 5 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/60 shadow-[0_8px_24px_-6px_rgba(18,59,131,0.08)]">
+              <div class="flex flex-col gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-light-blue text-royal-blue">
+                  <span class="material-symbols-outlined">calculate</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Literasi dan Numerasi</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Penguatan nalar kritis, pemahaman bacaan, dan pemecahan masalah matematika secara terstruktur.</p>
+              </div>
+              <footer class="pt-5 mt-5 border-t border-light-outline-variant/40">
+                <a href="#ppdb" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Pelajari Lebih Lanjut</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+
+            <!-- Program 6 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/60 shadow-[0_8px_24px_-6px_rgba(18,59,131,0.08)]">
+              <div class="flex flex-col gap-3">
+                <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-tertiary-95 text-teal-deep">
+                  <span class="material-symbols-outlined">palette</span>
+                </div>
+                <h3 data-design-text-token="title-md" class="font-title text-title-md text-primary-navy">Pengembangan Bakat dan Minat</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">Ekstrakurikuler Pramuka, robotik, kaligrafi, hadroh, panahan, dan olahraga prestasi siswa.</p>
+              </div>
+              <footer class="pt-5 mt-5 border-t border-light-outline-variant/40">
+                <a href="#ppdb" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Pelajari Lebih Lanjut</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </footer>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- F. LATEST ANNOUNCEMENTS -->
+      <section id="pengumuman" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-royal-blue">PAPAN INFORMASI</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary-navy">Informasi &amp; Pengumuman</h2>
+            </div>
+            <a href="#pengumuman" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+              <span>Lihat Semua</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="rounded-2xl bg-light-surface-container border border-light-outline-variant/50 p-6 lg:p-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+              <!-- Notice 1 -->
+              <a href="#ppdb" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/50 shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center rounded-full bg-gold-soft px-3 py-1 font-label text-label-sm text-on-gold-soft">PPDB 2026/2027</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">10 Des 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-primary-navy">Pembukaan Pendaftaran Gelombang I Jalur Prestasi &amp; Reguler</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Calon peserta didik baru dapat mengisi formulir daring dan mengunggah berkas mulai 15 Desember 2026.</p>
+                </div>
+                <div class="pt-4 mt-4 flex items-center justify-end text-royal-blue">
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </div>
+              </a>
+
+              <!-- Notice 2 -->
+              <a href="#pengumuman" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/50 shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center rounded-full bg-light-blue px-3 py-1 font-label text-label-sm text-primary-navy">Akademik</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">04 Des 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-primary-navy">Jadwal Penilaian Akhir Semester Ganjil &amp; Pembagian Rapor</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Pembagian rapor semester ganjil dilaksanakan bersama orang tua/wali pada Sabtu, 19 Desember 2026.</p>
+                </div>
+                <div class="pt-4 mt-4 flex items-center justify-end text-royal-blue">
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </div>
+              </a>
+
+              <!-- Notice 3 -->
+              <a href="#pengumuman" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full flex flex-col justify-between rounded-xl bg-light-surface p-6 border border-light-outline-variant/50 shadow-sm hover:-translate-y-0.5 transition-transform duration-state-change">
+                <div class="flex flex-col gap-3">
+                  <div class="flex items-center justify-between gap-2">
+                    <span class="inline-flex items-center rounded-full bg-tertiary-95 px-3 py-1 font-label text-label-sm text-teal-deep">Keagamaan</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">28 Nov 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-primary-navy">Ujian Munaqosyah Tahfidz Juz 30 &amp; Juz 29 Semester Ini</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Daftar peserta munaqosyah serta pembagian ruang uji telah tersedia di papan pengumuman madrasah.</p>
+                </div>
+                <div class="pt-4 mt-4 flex items-center justify-end text-royal-blue">
+                  <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- G. NEWS AND ACTIVITIES -->
+      <section id="berita" class="py-section-sm lg:py-section-lg bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="flex flex-wrap items-end justify-between gap-4 mb-10">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-royal-blue">KABAR MADRASAH</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary-navy">Berita &amp; Kegiatan Terbaru</h2>
+            </div>
+            <a href="#berita" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+              <span>Semua Berita</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6 items-stretch">
+            <!-- News Card 1 -->
+            <article class="h-full flex flex-col justify-between rounded-xl overflow-hidden bg-light-surface border border-light-outline-variant/60 shadow-[0_10px_28px_-8px_rgba(18,59,131,0.1)]">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsGGAmzLpP3nUawOdq87LuiHUw9uXr-bXFU6hsK8Z9CP2buS8ZR5a6PPlIPpDhvMMwUwabnrgKsHPhCxYLI1VTS4A3LpIT5sRr-98oPB8bzzphPD0QgEF-4odl5XPC1qESdHKjR3h1wI9Nkk65wNQuYXmqy_1Jj4AwtYfAMicm_OyTwAPh0CWjCpZiK7zhb0Z0Pq7S_thK9Nm2cphbVIPdQLVf9sLOjpl-teTy2vq5QnVY0Q" alt="Peringatan Hari Besar Islam di aula Madrasah Al-Hikmah" class="w-full h-52 object-cover">
+                <div class="p-6 flex flex-col gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="rounded-full bg-tertiary-95 px-3 py-1 font-label text-label-sm text-teal-deep">Kegiatan Islami</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">06 Des 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-primary-navy">Peringatan Maulid Nabi &amp; Pentas Seni Islami Bersama Siswa</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Ratusan siswa mengikuti tausiyah kebangsaan, pembacaan shalawat, dan lomba kaligrafi di aula utama madrasah.</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="#berita" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Baca Selengkapnya</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- News Card 2 -->
+            <article class="h-full flex flex-col justify-between rounded-xl overflow-hidden bg-light-surface border border-light-outline-variant/60 shadow-[0_10px_28px_-8px_rgba(18,59,131,0.1)]">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6_uzWT-124WHMdMRwgNWg4MYcgNzLk_YmS0QT4gfkgxPXG7IZjz6PM3FHKO7GcseMbkJavCAAeguWLJuqAXPRhof0WSEK4DmehAgRHWP6KmSR9iVqgatDgPHj0c8C1A1d8NTQCFfxpc9vExW5doYY6hobc7jzwr8yfVQQvTj1LIU9Vg39TSlJkSAhB_zv5Gobmv1funv6pdBZHEDZqGpnav31QxpApXGVybbkQe3R6dCsA171WtTc" alt="Siswa Madrasah Al-Hikmah meraih piala juara KSM tingkat provinsi" class="w-full h-52 object-cover">
+                <div class="p-6 flex flex-col gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="rounded-full bg-gold-soft px-3 py-1 font-label text-label-sm text-on-gold-soft">Prestasi Siswa</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">29 Nov 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-primary-navy">Tim Olimpiade Madrasah Raih Medali Emas KSM Tingkat Provinsi</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Tiga delegasi madrasah berhasil menjuarai bidang Matematika Terintegrasi dan IPA dalam Kompetisi Sains Madrasah.</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="#berita" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Baca Selengkapnya</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- News Card 3 -->
+            <article class="h-full flex flex-col justify-between rounded-xl overflow-hidden bg-light-surface border border-light-outline-variant/60 shadow-[0_10px_28px_-8px_rgba(18,59,131,0.1)]">
+              <div>
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrC4HYjpNe6w8dDkSv4H6dg2BxubhIka-Xo67qv8IZt_uFozvEayPP3IkQtOtZHymh3jNLmQFr5tWKpOSb-LTBokA4B9J1Mv2_RL4UG694UJHhYocGh2AYmz3t14e8TTW5TS0yn0WIOJQEMfi6rFeCR99jR621dEfAzlQczTyiD4_h0GCTNz8pS_Ji0tEc7ic8PooYi7GN10JPFf8qPGjOgv0oXT2hX6J-8kv4wthZavneI0I-U1aA" alt="Siswa melakukan praktik pembelajaran sains dan keagamaan di kelas modern" class="w-full h-52 object-cover">
+                <div class="p-6 flex flex-col gap-3">
+                  <div class="flex items-center gap-3">
+                    <span class="rounded-full bg-light-blue px-3 py-1 font-label text-label-sm text-primary-navy">Pembelajaran</span>
+                    <span class="font-label text-label-sm text-light-on-surface-variant tabular-nums">18 Nov 2026</span>
+                  </div>
+                  <h3 class="font-title text-title-md text-primary-navy">Praktik Ibadah Amaliyah &amp; Eksperimen Sains Terpadu Kelas Unggulan</h3>
+                  <p class="font-body text-body-md text-light-on-surface-variant">Pembelajaran aktif memadukan praktik shalat berjamaah, fiqih keseharian, dan proyek sains berbasis teknologi.</p>
+                </div>
+              </div>
+              <div class="px-6 pb-6">
+                <a href="#berita" class="inline-flex items-center gap-1.5 font-label text-label-lg text-royal-blue hover:text-primary-navy transition-colors">
+                  <span>Baca Selengkapnya</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- H. GALLERY -->
+      <section id="galeri" class="py-section-sm lg:py-section-lg bg-light-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-8">
+            <div class="flex flex-col gap-2">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-royal-blue">DOKUMENTASI KEGIATAN</span>
+              <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-primary-navy">Galeri Madrasah</h2>
+            </div>
+
+            <!-- Interactive Filter Pills -->
+            <div class="flex flex-wrap items-center gap-2" role="tablist" aria-label="Filter kategori galeri">
+              <button type="button" data-filter="semua" class="gallery-filter-btn rounded-full bg-royal-blue text-on-royal-blue px-4 py-2 font-label text-label-sm transition-colors">Semua</button>
+              <button type="button" data-filter="pembelajaran" class="gallery-filter-btn rounded-full bg-light-blue text-primary-navy hover:bg-primary-90 px-4 py-2 font-label text-label-sm transition-colors">Pembelajaran</button>
+              <button type="button" data-filter="keagamaan" class="gallery-filter-btn rounded-full bg-light-blue text-primary-navy hover:bg-primary-90 px-4 py-2 font-label text-label-sm transition-colors">Keagamaan</button>
+              <button type="button" data-filter="ekstrakurikuler" class="gallery-filter-btn rounded-full bg-light-blue text-primary-navy hover:bg-primary-90 px-4 py-2 font-label text-label-sm transition-colors">Ekstrakurikuler</button>
+              <button type="button" data-filter="prestasi" class="gallery-filter-btn rounded-full bg-light-blue text-primary-navy hover:bg-primary-90 px-4 py-2 font-label text-label-sm transition-colors">Prestasi</button>
+              <button type="button" data-filter="lingkungan" class="gallery-filter-btn rounded-full bg-light-blue text-primary-navy hover:bg-primary-90 px-4 py-2 font-label text-label-sm transition-colors">Lingkungan</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <figure data-category="pembelajaran" class="gallery-item group relative overflow-hidden rounded-xl bg-light-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCZZLYUg1hLzt-RQGOsx8-zNUkcz8ZaIDz9ugGB3maWay7YgrDQ9VexRsY6pwM_BsvbFjzDpIfpR-8IsWZL5tcnIApm-ay1rYb_8ZTbpH7IojOyf0nbQVV626ZSL0tcvZnEYfW65nTj_izUPZcP1GtmLT0jhRQatfujR9RNusAJzlNXgCXIKyixSz513A0iUKVs3lfUq0KPstj9SntEojuj5YQS_edI2Lcsx6gvVgTwOemMYT2Q8UYAnYSV" alt="Kegiatan belajar di perpustakaan digital madrasah" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <figcaption class="p-4 bg-light-surface border-t border-light-outline-variant/40">
+                <p class="font-title text-title-md text-primary-navy">Literasi Perpustakaan Digital</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Kegiatan Pembelajaran</p>
+              </figcaption>
+            </figure>
+
+            <figure data-category="keagamaan" class="gallery-item group relative overflow-hidden rounded-xl bg-light-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCFVsYp8FmDYXCOhCmJqG-lC4beC0hBuLzJrnSVU206NlM5H6gSJQuJgsFGd--rGWNCZJj5y6FiTFDYL7lzNwadYB3DK-IHaG4lMnsQR7qH4aoy8lZhwiWPTBiWMVHDsUIWBVQFnBkDGkA_IJ8BzTHGPhPvjTVXXHhWayf7xH6M9QbFFcDuXg-rZl3Ab-mxi6-ROCUHrJqrWCk1eN8nPGyMQTNLkmLY8yGAhrWDhAr3OYMdYiOYC_I1OgQ" alt="Halaqah tahfidz Al-Qur&#39;an siswa di masjid madrasah" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <figcaption class="p-4 bg-light-surface border-t border-light-outline-variant/40">
+                <p class="font-title text-title-md text-primary-navy">Halaqah Tahfidz Pagi</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Kegiatan Keagamaan</p>
+              </figcaption>
+            </figure>
+
+            <figure data-category="ekstrakurikuler" class="gallery-item group relative overflow-hidden rounded-xl bg-light-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA_oxSCvt72hbo0f88FVA9-HCa5Y2rC7lW_8rNuIhWD94SDcpgK468_fhImlmwbe8oV8LvFXudkQqrZIIbbxu9fZYxMVu8o3RO_uebO961c7ZYipJ8nMT6rI30VxLDhDkvuuHY1eqplViEq-kNiCVfNbX1ecaKv7RSEIvytqOVPwHsvn_BA-ONTtX76BWpHY5gVoU3yDN3qStVqqGlvZHWzRHcL5DKB82E_SOJdJdRY4rBPQWHOSHc" alt="Ekstrakurikuler robotik dan pramuka siswa" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <figcaption class="p-4 bg-light-surface border-t border-light-outline-variant/40">
+                <p class="font-title text-title-md text-primary-navy">Klub Robotik &amp; Kepanduan</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Ekstrakurikuler</p>
+              </figcaption>
+            </figure>
+
+            <figure data-category="prestasi" class="gallery-item group relative overflow-hidden rounded-xl bg-light-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB6_uzWT-124WHMdMRwgNWg4MYcgNzLk_YmS0QT4gfkgxPXG7IZjz6PM3FHKO7GcseMbkJavCAAeguWLJuqAXPRhof0WSEK4DmehAgRHWP6KmSR9iVqgatDgPHj0c8C1A1d8NTQCFfxpc9vExW5doYY6hobc7jzwr8yfVQQvTj1LIU9Vg39TSlJkSAhB_zv5Gobmv1funv6pdBZHEDZqGpnav31QxpApXGVybbkQe3R6dCsA171WtTc" alt="Penghargaan juara olimpiade sains siswa madrasah" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <figcaption class="p-4 bg-light-surface border-t border-light-outline-variant/40">
+                <p class="font-title text-title-md text-primary-navy">Juara Olimpiade Sains KSM</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Prestasi Siswa</p>
+              </figcaption>
+            </figure>
+
+            <figure data-category="lingkungan" class="gallery-item group relative overflow-hidden rounded-xl bg-light-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrD8k6SljhEuzRC95iTn7CtvpL4SbxX34xsFKcGDHV52wbKhCCGRxU1pVgzlp3b-t8Vfe717pt2TwkgD_Ro8Ywpn-CSPAf0eCJfVCm5O6X7LFEb3wszBo8cnOHA1wArO1QFdSpKw9gYzWo7iOpu-GfWDSjW4Wh8nhMhrI5w-3pZgP3jyUbDVlJqwT2lyXFC52cw_Iy0cp5D2_cucLg7xtQVEWafGUSIBzjOKc8qGI80xbvJpOI3I1R4hxg" alt="Selasar dan taman hijau lingkungan madrasah" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <figcaption class="p-4 bg-light-surface border-t border-light-outline-variant/40">
+                <p class="font-title text-title-md text-primary-navy">Taman &amp; Selasar Belajar Asri</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Lingkungan Madrasah</p>
+              </figcaption>
+            </figure>
+
+            <figure data-category="lingkungan" class="gallery-item group relative overflow-hidden rounded-xl bg-light-surface-container shadow-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrB7yABw1IJONNWeoUWJbZa0aP4fi1YbP3vKUO-xRDL7G_5F_sEQiOMdsu0CnpmXe-TP2A8RFHQcTzIRKAWnP-p7zjyc6tSN3GQSyNtgRDJpf80habeF6nYjxkbfag2fIpqYsEzVi5A_P1M5quOa7DaDjA9aB3p3dSKU0GyZlGysqHvsbZERqrjudjNpbu47jDnUa0vWDI4y-peQS6TMpiA_8F_LLmdtNMHqs8863AtnjjM_sAyKE2QXWg" alt="Gedung utama Madrasah Al-Hikmah tampak depan" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+              <figcaption class="p-4 bg-light-surface border-t border-light-outline-variant/40">
+                <p class="font-title text-title-md text-primary-navy">Gedung Utama Kampus Terpadu</p>
+                <p class="font-body text-body-md text-light-on-surface-variant">Lingkungan Madrasah</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- I. CALL TO ACTION / PPDB -->
+      <section id="ppdb" class="py-section-sm lg:py-section-lg bg-light-surface-container-low">
+        <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+          <div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-primary-navy to-royal-blue px-8 py-12 lg:px-14 lg:py-16 shadow-[0_24px_60px_-15px_rgba(18,59,131,0.35)]">
+            <div class="pointer-events-none absolute -right-16 -top-16 h-64 w-64 rounded-full bg-on-primary-navy/10 blur-2xl" aria-hidden="true"></div>
+            <div class="pointer-events-none absolute -left-10 -bottom-16 h-56 w-56 rounded-full bg-teal/20 blur-2xl" aria-hidden="true"></div>
+
+            <div class="relative z-10 flex flex-col lg:flex-row lg:items-center justify-between gap-8">
+              <div class="max-w-2xl flex flex-col gap-3">
+                <span class="inline-flex w-fit items-center rounded-full bg-primary-10/60 border border-on-primary-navy/20 px-3.5 py-1 font-label text-label-sm text-on-primary-navy">Penerimaan Peserta Didik Baru 2026/2027</span>
+                <h2 class="font-headline text-headline-lg-mobile lg:text-headline-lg text-on-primary-navy text-balance">
+                  Bergabunglah Bersama Keluarga Besar Madrasah Kami
+                </h2>
+                <p class="font-body text-body-lg text-primary-90 text-pretty">
+                  Mulai perjalanan pendidikan terbaik dengan lingkungan Islami, guru profesional, dan program unggulan.
+                </p>
+              </div>
+              <div class="shrink-0">
+                <a href="#ppdb" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-2 rounded-full bg-gold-accent px-8 py-4 text-on-gold-accent font-label shadow-lg hover:bg-gold-soft transition-colors duration-state-change">
+                  <span data-design-text-token="label-lg">Daftar PPDB Sekarang</span>
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- J. FOOTER -->
+    <footer id="kontak" class="bg-primary-10 text-on-primary-navy pt-14 pb-8">
+      <div class="max-w-7xl mx-auto px-gutter-md sm:px-page-margin">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-on-primary-navy/15">
+          <!-- Brand & Contact Info -->
+          <div class="lg:col-span-4 flex flex-col gap-4">
+            <div class="flex items-center gap-3">
+              <div class="flex h-10 w-10 items-center justify-center rounded-md bg-royal-blue text-on-royal-blue">
+                <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                  <path d="M12 3L4 7V12C4 16.97 7.41 21.56 12 22.75C16.59 21.56 20 16.97 20 12V7L12 3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                  <path d="M8.5 11.5L12 9.5L15.5 11.5V15.5C14.4 14.9 13.2 14.7 12 15.2C10.8 14.7 9.6 14.9 8.5 15.5V11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+                </svg>
+              </div>
+              <div>
+                <p class="font-headline text-title-md text-on-primary-navy">Madrasah Al-Hikmah</p>
+                <p class="font-label text-label-sm text-primary-80">Berilmu, Berakhlak, Berprestasi</p>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-2.5 font-body text-body-md text-primary-90">
+              <p class="flex items-start gap-2.5">
+                <span class="material-symbols-outlined text-title-md text-gold-accent shrink-0" aria-hidden="true">location_on</span>
+                <span>Jl. Pendidikan Islam No. 45, Sleman, DI Yogyakarta 55281</span>
+              </p>
+              <p class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-title-md text-gold-accent shrink-0" aria-hidden="true">call</span>
+                <span class="tabular-nums">(0274) 558-2190</span>
+              </p>
+              <p class="flex items-center gap-2.5">
+                <span class="material-symbols-outlined text-title-md text-gold-accent shrink-0" aria-hidden="true">mail</span>
+                <span>info@madrasahalhikmah.sch.id</span>
+              </p>
+            </div>
+
+            <div class="flex items-center gap-3 pt-1">
+              <a href="#kontak" aria-label="Instagram Madrasah" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-on-primary-navy/10 text-on-primary-navy hover:bg-royal-blue transition-colors">
+                <span class="material-symbols-outlined text-title-md">photo_camera</span>
+              </a>
+              <a href="#kontak" aria-label="YouTube Madrasah" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-on-primary-navy/10 text-on-primary-navy hover:bg-royal-blue transition-colors">
+                <span class="material-symbols-outlined text-title-md">smart_display</span>
+              </a>
+              <a href="#kontak" aria-label="Portal Website" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-on-primary-navy/10 text-on-primary-navy hover:bg-royal-blue transition-colors">
+                <span class="material-symbols-outlined text-title-md">public</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Navigasi Cepat -->
+          <div class="lg:col-span-3 flex flex-col gap-3">
+            <h3 class="font-title text-title-md text-on-primary-navy">Navigasi Cepat</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-primary-90">
+              <li><a href="#beranda" class="hover:text-on-primary-navy transition-colors">Beranda</a></li>
+              <li><a href="#tentang" class="hover:text-on-primary-navy transition-colors">Profil Madrasah</a></li>
+              <li><a href="#berita" class="hover:text-on-primary-navy transition-colors">Berita &amp; Artikel</a></li>
+              <li><a href="#pengumuman" class="hover:text-on-primary-navy transition-colors">Pengumuman &amp; Agenda</a></li>
+              <li><a href="#galeri" class="hover:text-on-primary-navy transition-colors">Galeri Foto</a></li>
+            </ul>
+          </div>
+
+          <!-- Tautan Akademik -->
+          <div class="lg:col-span-3 flex flex-col gap-3">
+            <h3 class="font-title text-title-md text-on-primary-navy">Program Akademik</h3>
+            <ul class="flex flex-col gap-2 font-body text-body-md text-primary-90">
+              <li><a href="#program" class="hover:text-on-primary-navy transition-colors">Program Tahfidz Al-Qur&#39;an</a></li>
+              <li><a href="#program" class="hover:text-on-primary-navy transition-colors">Pendidikan Agama Islam</a></li>
+              <li><a href="#program" class="hover:text-on-primary-navy transition-colors">Sains dan Teknologi</a></li>
+              <li><a href="#program" class="hover:text-on-primary-navy transition-colors">Bahasa Arab dan Inggris</a></li>
+              <li><a href="#program" class="hover:text-on-primary-navy transition-colors">Pengembangan Bakat</a></li>
+            </ul>
+          </div>
+
+          <!-- Informasi PPDB -->
+          <div class="lg:col-span-2 flex flex-col gap-3">
+            <h3 class="font-title text-title-md text-on-primary-navy">Informasi PPDB</h3>
+            <p class="font-body text-body-md text-primary-90">Pendaftaran Tahun Ajaran 2026/2027 dibuka setiap hari kerja pukul 07.30–14.30 WIB.</p>
+            <a href="#ppdb" class="inline-flex w-fit items-center gap-1.5 font-label text-label-lg text-gold-accent hover:text-gold-soft transition-colors">
+              <span>Panduan PPDB</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 font-body text-body-md text-primary-80">
+          <p>© 2026 Madrasah Al-Hikmah. Hak Cipta Dilindungi.</p>
+          <p>Berilmu, Berakhlak, Berprestasi</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    // Mobile drawer toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileDrawer = document.getElementById('mobile-drawer');
+    if (mobileMenuBtn && mobileDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileDrawer.classList.toggle('hidden');
+      });
+    }
+
+    // Search bar toggle
+    const searchToggleBtn = document.getElementById('search-toggle-btn');
+    const searchCloseBtn = document.getElementById('search-close-btn');
+    const searchBar = document.getElementById('search-bar');
+    if (searchToggleBtn && searchBar) {
+      searchToggleBtn.addEventListener('click', () => {
+        searchBar.classList.toggle('hidden');
+      });
+    }
+    if (searchCloseBtn && searchBar) {
+      searchCloseBtn.addEventListener('click', () => {
+        searchBar.classList.add('hidden');
+      });
+    }
+
+    // Gallery category filter
+    const filterButtons = document.querySelectorAll('.gallery-filter-btn');
+    const galleryItems = document.querySelectorAll('.gallery-item');
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+        filterButtons.forEach((b) => {
+          b.classList.remove('bg-royal-blue', 'text-on-royal-blue');
+          b.classList.add('bg-light-blue', 'text-primary-navy');
+        });
+        btn.classList.remove('bg-light-blue', 'text-primary-navy');
+        btn.classList.add('bg-royal-blue', 'text-on-royal-blue');
+
+        galleryItems.forEach((item) => {
+          const cat = item.getAttribute('data-category');
+          if (selected === 'semua' || cat === selected) {
+            item.classList.remove('hidden');
+          } else {
+            item.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+
+
+</body></html>
